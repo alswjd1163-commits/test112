@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f8f5ee"/>
+  <circle cx="190" cy="120" r="190" fill="#f3b23e" opacity=".28"/>
+  <circle cx="1000" cy="500" r="260" fill="#236b4e" opacity=".18"/>
+  <rect x="90" y="80" width="1020" height="470" rx="52" fill="white" opacity=".74"/>
+  <text x="145" y="205" font-family="Arial, sans-serif" font-size="42" font-weight="800" fill="#236b4e">경남 우리말 가꿈이</text>
+  <text x="145" y="315" font-family="Arial, sans-serif" font-size="72" font-weight="900" fill="#1f2a24">쉽고 바른 말,</text>
+  <text x="145" y="405" font-family="Arial, sans-serif" font-size="72" font-weight="900" fill="#1f2a24">함께 가꾸는 경남</text>
+  <text x="145" y="478" font-family="Arial, sans-serif" font-size="28" font-weight="600" fill="#6f766e">대학생이 만드는 지역 언어문화 활동</text>
+</svg>
